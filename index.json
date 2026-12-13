@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "updated": "2026-12-13",
+  "plugins": [
+    {
+      "id": "3d-board",
+      "name": "3D Board",
+      "version": "1.0.0",
+      "author": "Burrow examples",
+      "description": "View any Burrow board in 3D with cards, labels, and connecting lines.",
+      "permissions": [
+        "board-view",
+        "read-boards"
+      ],
+      "download": "plugins/3d-board-1.0.0.burrowplugin",
+      "sha256": "d5dbd1e219bda7db267773c75e22b5749906f83f5deddda20bc4dcf62210e294",
+      "fingerprint": "6e8dbbde1ae8c010e769b050517bb98f48f9c2352414f95f571d415b9a430dde"
+    },
+    {
+      "id": "3d-world",
+      "name": "3D World",
+      "version": "1.0.0",
+      "author": "Burrow examples",
+      "description": "Walk through your burrow in 3D: folders are rooms and notes are glowing objects you can read.",
+      "permissions": [
+        "app-mode",
+        "read-notes"
+      ],
+      "download": "plugins/3d-world-1.0.0.burrowplugin",
+      "sha256": "9ea6d8ab5387f182e42fc834541cb99f40d515877ee6a520d76abfb6e2824a1f",
+      "fingerprint": "81fbfc28d74679d3631dc6392c94a5988ff1115b786b21bcc2be965584bef93f"
+    },
+    {
+      "id": "chart-blocks",
+      "name": "Chart blocks",
+      "version": "1.0.0",
+      "author": "Burrow examples",
+      "description": "Draws simple bar, line, and pie charts from fenced chart code blocks in your notes.",
+      "permissions": [
+        "code-blocks"
+      ],
+      "download": "plugins/chart-blocks-1.0.0.burrowplugin",
+      "sha256": "f4c4105629de8a41a1e322bc8365b3ac81bdec1cc4316f01bfc71441951902ca",
+      "fingerprint": "83f479451cc1d5bfb3df6032bea316437b212b670797215d44a53fd6c1fc0265"
+    },
+    {
+      "id": "retro-terminal",
+      "name": "Retro terminal",
+      "version": "1.0.0",
+      "author": "Burrow examples",
+      "description": "Gives all of Burrow a classic green-on-black phosphor terminal look.",
+      "permissions": [
+        "restyle"
+      ],
+      "download": "plugins/retro-terminal-1.0.0.burrowplugin",
+      "sha256": "7c7344fec99c594583fa6a8b40689a61d10d20482ab889758a530231e6e1ff95",
+      "fingerprint": "54b37b60ce738e21e461f833ab1138ec138ca7681bacfdec0b9767ead7130d23"
+    },
+    {
+      "id": "word-count",
+      "name": "Word count",
+      "version": "1.0.0",
+      "author": "Burrow examples",
+      "description": "Counts the words, characters, and reading time of the note you have open.",
+      "permissions": [
+        "panel",
+        "read-notes"
+      ],
+      "download": "plugins/word-count-1.0.0.burrowplugin",
+      "sha256": "af98f7dcfe1e9d33045f64972ba0517a4e897a8fa18b379e6d4bfd4d35c26fbb",
+      "fingerprint": "c50e2cd39ed852b4fa27baf1e80513c8798f70e095b3c77bdc8c1d8d6592281c"
+    }
+  ]
+}
